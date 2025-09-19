@@ -3,7 +3,7 @@ import styles from "../page.module.css";
 
 const page = () => {
   return (
-    <div className={styles.page}>About page</div>
+    <div className={styles.page}><p style={{ color: "black" }}>ABOUT</p></div>
   )
 }
 

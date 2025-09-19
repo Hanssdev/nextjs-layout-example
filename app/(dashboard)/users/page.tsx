@@ -1,7 +1,7 @@
 import React from "react";
 
 const Page = () => {
-  return <div>Users page</div>;
+  return <div>Users Page</div>;
 };
 
 export default Page;
